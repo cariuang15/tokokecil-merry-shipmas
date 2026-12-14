@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+shop.json
+shop.json.tmp
+
+*.mp4
