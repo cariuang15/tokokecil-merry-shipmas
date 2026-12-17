@@ -5,6 +5,24 @@ Built for **Merry Shipmas Online** by Dani Lingga Nugraha
 Pledge: *a Telegram shop app for small Indonesian sellers.*
 Main challenge: **Fetch.ai — Agents That Ship** (ASI:One + Agentverse).
 
+## ▶️ Live demo — try the shop agent now
+
+**[Chat with TokoKecil Shop Assistant on ASI:One](https://asi1.ai/ai/agent1qf893mwkqtfg5s0lt2085dzlc6d9gcsdxlg5wucxcfyvs3de7jvkx6jzycy)**
+— this is the primary demo. Agent profile:
+[Agentverse](https://agentverse.ai/agents/details/agent1qf893mwkqtfg5s0lt2085dzlc6d9gcsdxlg5wucxcfyvs3de7jvkx6jzycy/profile).
+This GitHub repo is only the source code.
+
+### Try it in 30 seconds (example order)
+
+Open the ASI:One chat above and send these three messages:
+
+1. `menu` — see the Dapur Sari catalog with prices and stock.
+2. `tambah keripik 2` — adds 2× Keripik Singkong Balado to your cart.
+3. `checkout` — get the order total and manual QRIS payment instructions.
+
+Then send `saya sudah bayar` to mark the order paid, and `status order`
+to check it. That is the whole buyer flow — no hunting needed.
+
 ## The problem
 
 Millions of small Indonesian sellers — snack makers, coffee roasters,
